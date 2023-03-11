@@ -1,1 +1,24 @@
-asd
+| Command | Permission | Description
+| --- | --- | --- |
+| /admin duty | factions.commands.admin.duty | Toggle admin duty. Aliases: /staffmode; /staff |
+| /admin claimspawn | factions.commands.admin.claimspawn | Gives the claiming wand |
+| /admin vanish | factions.commands.admin.vanish | Toggle vanish |
+| /admin items help | factions.commands.admin.items| Gives custom items to player |
+| /admin deletefaction \<faction\>| factions.commands.admin.deletefaction | Disbands a faction |
+| /admin deposit \<faction\> \<amount\> | factions.commands.admin.deposit | Deposits the amount to the faction's bank |
+| /admin withdraw \<faction\> \<amount\> | factions.commands.admin.withdraw | Withdras the amount from the faction's bank |
+| /admin freeze \<player\> | factions.commands.admin.freeze | Freezes the player |
+| /admin givemoney \<player\> \<amount\> | factions.commands.admin.givemoney | Gives money to player |
+| /admin takemoney \<player\> \<amount\> | factions.commands.admin.takemoney | Takes money to player |
+| /admin removeplayer \<player\> \<faction\> | factions.commands.admin.removeplayer | Kicks the player from the faction |
+| /admin resetreclaim \<all \| player\> | factions.commands.admin.resetreclaim | Resets reclaim |
+| /admin setdtr \<faction\> \<dtr\> | factions.commands.admin.setdtr | Sets DTR to faction |
+| /admin setfactionleader \<faction\> \<player\> | factions.commands.admin.setfactionleader | Sets the player as faction leader |
+| /admin setfactionname \<faction\> \<name\> | factions.commands.admin.setfactionname | Renames the faction |
+| /admin setplayerfaction \<player\> \<faction\> | factions.commands.admin.setplayerfaction | Sets player's faction |
+| /admin help | factions.commands.admin.help | Shows the admin commands |
+| /customtimer create \<name\> | factions.admin.customtimer | Creates a custom timer |
+| /customtimer delete \<name\> | factions.admin.customtimer | Delete the custom timer |
+| /customtimer settext \<name\> \<text\> | factions.admin.customtimer | Modify the text to the new text |
+| /customtimer settime \<name\> \<time\>h\|m | factions.admin.customtimer | Sets the time to the new time |
+| /customtimer list | factions.admin.customtimer | List of the custom timers |
