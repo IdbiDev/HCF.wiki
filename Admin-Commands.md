@@ -16,6 +16,7 @@
 | /admin setfactionleader \<faction\> \<player\> | factions.commands.admin.setfactionleader | Sets the player as faction leader |
 | /admin setfactionname \<faction\> \<name\> | factions.commands.admin.setfactionname | Renames the faction |
 | /admin setplayerfaction \<player\> \<faction\> | factions.commands.admin.setplayerfaction | Sets player's faction |
+| /admin reload | factions.commands.admin.reload | Reloads config, messages, and class config file |
 | /admin help | factions.commands.admin.help | Shows the admin commands |
 | /customtimer create \<name\> | factions.admin.customtimer | Creates a custom timer |
 | /customtimer delete \<name\> | factions.admin.customtimer | Delete the custom timer |
