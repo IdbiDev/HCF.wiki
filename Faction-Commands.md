@@ -31,7 +31,7 @@
 | /faction manage | factions.commands.manage | Opens the faction menu |
 | /faction show [faction \| player] | factions.commands.show | Shows the faction information |
 | /faction stats [player] | factions.commands.stats | Shows the player statistics |
-| /faction event <start | stop> <sotw | eotw | deathmatch> | factions.commands.event | Starts faction event
+| /faction event \<start \| stop\> \<sotw \| eotw \| deathmatch\> | factions.commands.event | Starts faction event
 | /ally invite \<faction\> | factions.commands.ally.invite | Invites the faction to faction's ally |
 | /ally accept \<faction\> | factions.commands.ally.accept | Accept the alliance invite |
 | /ally decline \<faction\> | factions.commands.ally.decline| Declines the alliance invite |
