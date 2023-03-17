@@ -23,3 +23,4 @@
 | /customtimer settext \<name\> \<text\> | factions.admin.customtimer | Modify the text to the new text |
 | /customtimer settime \<name\> \<time\>h\|m | factions.admin.customtimer | Sets the time to the new time |
 | /customtimer list | factions.admin.customtimer | List of the custom timers |
+| /rollback <player> | factions.commands.admin.rollback | Open rollback menu
