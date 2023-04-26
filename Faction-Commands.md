@@ -40,3 +40,4 @@
 | /ally accept \<faction\> | factions.commands.ally.accept | Accept the alliance invite |
 | /ally decline \<faction\> | factions.commands.ally.decline| Declines the alliance invite |
 | /ally resolve \<faction\> | factions.commands.ally.resolve | Resolve the alliance |
+| /ally uninvite \<faction\> | factions.commands.ally.uninvite | Uninvite faction |
