@@ -36,6 +36,7 @@
 | /faction unfocus | factions.commands.unfocus | Unfocusing the faction |
 | /faction rally | factions.commands.rally | Share your location with your faction |
 | /faction unrally | factions.commands.unrally | Clear factions rally |
+| /faction promote \<player\> | factions.commands.promote | Promotes player to the next rank |
 | /ally invite \<faction\> | factions.commands.ally.invite | Invites the faction to faction's ally |
 | /ally accept \<faction\> | factions.commands.ally.accept | Accept the alliance invite |
 | /ally decline \<faction\> | factions.commands.ally.decline| Declines the alliance invite |
