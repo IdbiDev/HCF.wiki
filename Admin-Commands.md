@@ -18,10 +18,10 @@
 | /admin setplayerfaction \<player\> \<faction\> | factions.commands.admin.setplayerfaction | Sets player's faction |
 | /admin reload | factions.commands.admin.reload | Reloads config, messages, and class config file |
 | /admin help | factions.commands.admin.help | Shows the admin commands |
-| /customtimer create \<name\> | factions.admin.customtimer | Creates a custom timer |
-| /customtimer delete \<name\> | factions.admin.customtimer | Delete the custom timer |
-| /customtimer settext \<name\> \<text\> | factions.admin.customtimer | Modify the text to the new text |
-| /customtimer settime \<name\> \<time\>h\|m | factions.admin.customtimer | Sets the time to the new time |
-| /customtimer list | factions.admin.customtimer | List of the custom timers |
+| /customtimer create \<name\> | factions.commands.admin.customtimer | Creates a custom timer |
+| /customtimer delete \<name\> | ffactions.commands.admin.customtimer | Delete the custom timer |
+| /customtimer settext \<name\> \<text\> | factions.commands.admin.customtimer | Modify the text to the new text |
+| /customtimer settime \<name\> \<time\>h\|m | factions.commands.admin.customtimer | Sets the time to the new time |
+| /customtimer list | factions.commands.admin.customtimer | List of the custom timers |
 | /rollback \<player\> [id] | factions.commands.admin.rollback | Open rollback menu |
 | /slots set <new slot> | factions.commands.admin.slots | Set server's slot. Server restart will reset this value. |
