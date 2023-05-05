@@ -1,1 +1,2 @@
-Welcome to the HCF wiki!
+Reclaim permission:
+factions.reclaim.<rank>
