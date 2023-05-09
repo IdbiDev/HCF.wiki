@@ -1,6 +1,11 @@
 # How to create Roads?
-* Először készíts egy custom claimet a road nevével (`/customclaim create &9North_Road`)
-* Claimeld le a roadot (`/customclaim claim &9North_Road special`)
+* Először készíts egy custom claimet a road nevével (`/customclaim create &9North_Road`).
+* Claimeld le a roadot (`/customclaim claim &9North_Road special`).
+
+# How to claim Spawn?
+* You must be in Staff Duty (`/staff`).
+* You need to type `/staff claimspawn` command.
+* Claim the spawn area with the Wand.
 
 # How to create KoTH?
 * Először készíts egy custom claimet a KoTH nevével (`/customclaim create &5KoTH_Name`).
