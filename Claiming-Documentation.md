@@ -5,8 +5,8 @@
 # How to claim Spawn?
 * You must be in Staff Duty (`/staff`).
 * You need to type `/staff claimspawn` command.
-* Select the Spawn area with the Wand.
-* Finish Spawn claim with Shift + Right Click.
+* Select the Spawn area with Wand.
+* Finish Spawn claim with `Shift + Right Click` with Wand.
 
 # How to create KoTH?
 * Először készíts egy custom claimet a KoTH nevével (`/customclaim create &5KoTH_Name`).
