@@ -4,7 +4,8 @@
 
 # How to claim Spawn?
 * You must be in Staff Duty (`/staff`).
-* You need to type `/staff claimspawn` command.
+* You need to create a customclaim (`customclaim create &aSpawn`)
+* Claim the zone (`customclaim claim spawn protected`)
 * Select the Spawn area with Wand.
 * Finish Spawn claim with `Shift + Right Click` with Wand.
 
